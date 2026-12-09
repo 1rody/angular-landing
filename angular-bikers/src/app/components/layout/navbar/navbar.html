@@ -1,19 +1,26 @@
 <header class="navigation-top fixed  z-40 w-full">
     <nav id="desktop_nav" class="navigation-top__container flex-col hidden lg:flex">
-        <ul class="navigation-top__list uppercase text-md border-b-1 border-black/10 flex p-5 bg-white shadow-2xs gap-5 w-full justify-between">
-            <li class="navigation-brand font-black "><a href="#servicos">Angular.biker</a></li>
+        <div class="navigation-top__list uppercase text-sm px-5  flex p-1 backdrop-blur-3xl bg-white/13 text-white shadow-2xs gap-5 w-full justify-between">
+            <div class="flex gap-5">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a> 
+                <a href="#faq">FAQ</a>
+            </div>
+            <a href="#local">Shopping angular salvador bahia.</a>
+        </div>
+        <ul class="navigation-top__list uppercase text-md  flex p-5 bg-white/5 backdrop-blur-3xl text-white shadow-2xs gap-5 w-full justify-between">
+            <li class="navigation-brand font-black "><a href="#servicos">Angular bikes</a></li>
             <li><a href="#local">Login</a></li>
         </ul>
-        <ul class="navigation-top__list uppercase text-sm px-5 border-b-1 border-black/10 flex p-1 bg-white shadow-2xs gap-5 w-full justify-between">
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Serviços</a></li>   
-            
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="#local">Localização</a></li>
-        </ul>
+        <div class="showcase_announcment flex swipe-left    gap-8 w-infinite items-center  p-3 bg-black text-white ">
+            @for (item of announcements; track item.id) {
+                <span>{{ item.text01 }}<strong class="bg-red-500 text-black">{{ item.text02 }}</strong>{{ item.text03 }}</span>
+            }
+        </div>
+
     </nav>
     <nav id="mobile" class="navigation-top__container flex lg:hidden">
-        <ul class="navigation-top__list uppercase text-md border-b-1 border-black/10 flex p-5 bg-white shadow-2xs gap-5 w-full justify-between">
+        <ul class="navigation-top__list uppercase text-md  bg-white/5 backdrop-blur-3xl flex p-5 text-white shadow-2xs gap-5 w-full justify-between">
             <li class="navigation-brand  font-black"><a href="#servicos">Angular.biker</a></li>
             <li><button><img src="/assets/icons/menu.svg" class="w-10 h-3 object-cover" alt="Menu"/></button></li>
         </ul>

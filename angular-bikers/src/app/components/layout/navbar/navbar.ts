@@ -1,5 +1,6 @@
 
 import { Component } from '@angular/core';
+import { ANNOUNCEMENTS } from '../../../data/announcements';
 
 //todo ts e criado para o import
 @Component({
@@ -7,4 +8,6 @@ import { Component } from '@angular/core';
   templateUrl: './navbar.html',  // liga o .html
 })
 
-export class Navbar {}
+export class Navbar {
+     announcements = ANNOUNCEMENTS;
+}

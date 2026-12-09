@@ -7,3 +7,6 @@
   width: 300vw;
   min-width: 100%;
 }
+body {
+    background-color: var(--color-black);
+}

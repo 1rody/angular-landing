@@ -1,9 +1,5 @@
-<section id="showcase" class="showcase  w-full flex  flex-col ">
-    <div class="showcase_announcment flex swipe-left    gap-8 w-infinite items-center   p-8 bg-black text-white font-black">
-        @for (item of announcements; track item.id) {
-            <span>{{ item.text01 }}<strong class="bg-red-500 text-black">{{ item.text02 }}</strong>{{ item.text03 }}</span>
-        }
-    </div>
+<section id="showcase" class="showcase overflow-x-hidden  w-full flex  flex-col ">
+
     <div class="showcase__content flex flex-col gap-5 w-full h-full sticky top-[10px] items-center justify-center ">
 
         <img src="/assets/backgrounds/banner01.webp" alt="Imagem de um ciclista" class=" w-full h-screen  object-cover" />
