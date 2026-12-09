@@ -1,0 +1,11 @@
+@keyframes swipe-left {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-500px);
+    }
+}
+.swipe-left {
+    animation: swipe-left 10s linear infinite;
+}

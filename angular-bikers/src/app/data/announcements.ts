@@ -46,5 +46,10 @@ export const ANNOUNCEMENTS: Announcement[] = [
         text03: '',
         description: 'Encontre revendedores autorizados próximos a você e tenha acesso a produtos e serviços de qualidade.',
         link: '/revendedores'
-    }
+    },
+    { id: 6, text01: 'Frete grátis acima de ', text02: 'R$ 299', description: 'Frete grátis para Salvador em compras acima de R$ 299.', link: '/frete' },
+    { id: 7, text01: 'Parcele em até ', text02: '10x', text03: ' sem juros', description: 'Pagamento em até 10x sem juros no cartão.', link: '/pagamento' },
+    { id: 8, text01: 'Revisão completa em ', text02: '24h', description: 'Deixe pela manhã e busque no dia seguinte.', link: '/servicos' },
+    { id: 9, text01: 'Capacetes a partir de ', text02: 'R$ 189', description: 'Capacetes certificados pelo Inmetro.', link: '/acessorios/capacetes' },
+    { id: 10, text01: 'Troca de óleo com ', text02: '20%', text03: ' de desconto', description: 'Válido de segunda a quinta-feira.', link: '/servicos/oleo' },
 ];
