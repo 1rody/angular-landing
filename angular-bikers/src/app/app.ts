@@ -10,5 +10,5 @@ import { Showcase } from './components/sections/landing/showcase/showcase';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('y');
+  protected readonly title = signal('Angular bikers');
 }
