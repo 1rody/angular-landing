@@ -2,6 +2,7 @@
 
 @import 'tailwindcss';
 @import '../src/app//styles/components/animations/stripe.css';
+@import '../src/app//styles/components/animations/show.css';
 
 .w-infinite {
   width: 300vw;

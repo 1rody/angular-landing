@@ -1,6 +1,6 @@
 <header class="navigation-top fixed z-40 w-full ">
     <nav id="desktop_nav" class="navigation-top__container  flex-col hidden lg:flex">
-        <div class="navigation-top__list uppercase  text-sm px-5 flex p-1 backdrop-blur-3xl bg-black/100 text-white shadow-2xs gap-5 w-full justify-between">
+        <div class="navigation-top__list uppercase fade-in text-sm px-5 flex p-1 backdrop-blur-3xl bg-black/100 text-white shadow-2xs gap-5 w-full justify-between">
             <div class="flex gap-5">
                 <a href="#sobre">Sobre</a>
                 <a href="#servicos">Serviços</a> 
@@ -8,11 +8,11 @@
             </div>
             <a href="#local">Shopping angular salvador bahia.</a>
         </div>
-        <ul class="navigation-top__list uppercase text-md  flex p-5 bg-black/90 backdrop-blur-3xl text-white shadow-2xs gap-5 w-full justify-between">
+        <ul class="navigation-top__list uppercase text-md z-30 fade-in flex p-5 bg-black/90 backdrop-blur-3xl text-white shadow-2xs gap-5 w-full justify-between">
             <li class="navigation-brand font-black "><a href="#servicos">Angular bikes</a></li>
             <li><a href="#local">Login</a></li>
         </ul>
-        <div class="showcase_announcment flex swipe-left  bg-black  gap-8 w-infinite items-center  p-3  text-white ">
+        <div class="showcase_announcment flex swipe-left  z-20  bg-black  gap-8 w-infinite items-center  p-3  text-white ">
             @for (item of announcements; track item.id) {
                 <span>{{ item.text01 }}<strong class="bg-red-500 text-black">{{ item.text02 }}</strong>{{ item.text03 }}</span>
             }
