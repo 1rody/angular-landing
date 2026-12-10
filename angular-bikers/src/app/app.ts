@@ -3,9 +3,11 @@ import { Component, signal } from '@angular/core';
 import { Navbar } from './components/layout/navbar/navbar';
 import { Hero } from './components/sections/landing/hero/hero';
 import { Showcase } from './components/sections/landing/showcase/showcase';
+import { Model01 } from './components/sections/landing/model-showcase/model-01/model01';
+import { Cookies } from './components/sections/landing/cookies/hero';
 
 @Component({
-  imports: [Navbar, Hero, Showcase],
+  imports: [Navbar, Hero, Showcase, Model01, Cookies],
   selector: 'app-root',
   templateUrl: './app.html',
 })
